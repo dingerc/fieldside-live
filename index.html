@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#052047">
+  <title>Live score · Fieldside</title>
+  <link rel="stylesheet" href="live.css">
+</head>
+<body>
+  <main id="app" aria-live="polite">
+    <header class="band">
+      <div class="badge" id="status">Loading…</div>
+      <div class="scoreboard">
+        <div class="side">
+          <div class="name" id="team">—</div>
+          <div class="score" id="score-us">–</div>
+        </div>
+        <div class="dash" aria-hidden="true">–</div>
+        <div class="side">
+          <div class="name" id="opponent">—</div>
+          <div class="score" id="score-them">–</div>
+        </div>
+      </div>
+      <div class="clock-row">
+        <span class="period" id="period"></span>
+        <span class="clock" id="clock"></span>
+      </div>
+    </header>
+
+    <section class="card" id="goals-card" hidden>
+      <h2>Goals</h2>
+      <ol id="goals"></ol>
+    </section>
+
+    <section class="card message" id="message" hidden></section>
+
+    <footer>
+      <span id="updated"></span>
+      <span class="brand">Fieldside</span>
+    </footer>
+  </main>
+
+  <script src="live.js"></script>
+  <script src="https://cdn.apple-cloudkit.com/ck/2/cloudkit.js" async></script>
+</body>
+</html>
