@@ -8,7 +8,7 @@ const CONFIG = {
   container: "iCloud.com.kevinbell.fieldside",
   // CloudKit Console → (container) → Tokens & Keys → API Tokens. One per environment.
   apiTokens: {
-    production: "3c2a9d3103f97b7a0857453b7bf589dbdba0345520ef0ff2df32e76904e16e63",
+    production: "a4558185b8f1eafbad1f1dbe627f684523e6a68c8258d28b193a9c955147878c",
     development: "2df4caca1634706bba8d93f89a27d1c2a29ece695872a5a56a5db8d07019b484",
   },
   recordType: "LiveGame",
